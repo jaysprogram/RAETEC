@@ -72,17 +72,9 @@ All text content lives in `src/data/content.ts` as typed arrays. Edit there — 
 
 ## Deployment — Render
 
-Hosted as a **Web Service** on [Render](https://render.com).
-
-### Settings (Render dashboard)
-
-| Field | Value |
-|---|---|
-| Build command | `npm run build` |
-| Start command | `npm start` |
-| Auto-deploy | On push to `main` |
-
-`npm start` runs `vite preview --host --port $PORT`, which serves the `dist/` build on the port Render assigns.
+Hosted as a **Static Site** on Render, defined by the Blueprint in `render.yaml`
+(build: `npm ci && npm run build`, publish: `./dist`, auto-deploy on push to `main`).
+Custom domains: `raetec.net` and `www.raetec.net`.
 
 ### Manual redeploy
 
