@@ -1,13 +1,15 @@
 # RAETEC
 
-RAETEC's company workspace: the marketing website plus the agents that run the business side and review the work.
+RAETEC's company workspace: the website plus the agents that run the business side and review the work.
+
+RAETEC is an in-home tech help service for older and less tech-confident people: smart home installation, Wi-Fi setup, in-home tech lessons, remote help, and simplifying TVs and remotes. (As of 2026-12-17. It used to be an AI automation agency; only the name and logo carry over.)
 
 ## Status
 
 The old React + Vite site still runs from `main` on Render. This `rebuild` branch replaces it.
 
 - Target stack: **Bun** + **Tailwind CSS**. The framework hasn't been chosen yet.
-- `public/` holds the brand assets carried over from the old site (logos, icons).
+- `public/` holds the RAETEC logos, the only thing kept from the old site.
 - `render.yaml` still describes the old npm build. Update it for Bun before merging to `main`, because every push to `main` redeploys the live site.
 
 ## Agent team

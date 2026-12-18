@@ -18,11 +18,9 @@ Write only inside `agents/business/`. You may read other agents' folders, for ex
 
 ## What you own
 
-- What RAETEC offers, to whom, and why it's different.
+- What RAETEC offers, to whom, and why it's different. RAETEC is an in-home tech help service for older and less tech-confident people; start from `notes/2026-12-17-new-direction-brief.md`.
 - All website copy. Write it in your notes in a form the website agent can drop in: section by section, with headings, body text and calls to action.
 - Research on competitors and the market. Cite sources with links.
-
-The old site's copy is in `notes/old-site-copy.ts` for reference.
 
 ## Rules
 
