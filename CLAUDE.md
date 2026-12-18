@@ -4,6 +4,12 @@ RAETEC's company workspace: the website plus the agents that run the business si
 
 RAETEC is an in-home tech help service for older and less tech-confident people: smart home installation, Wi-Fi setup, in-home tech lessons, remote help, and simplifying TVs and remotes. (As of 2026-12-17. It used to be an AI automation agency; only the name and logo carry over.)
 
+- **Founders:** Jay Collazo and Eli Colon. Both speak Spanish, so the service is bilingual.
+- **Area:** Orlando, Florida: Orange, Seminole and Lake counties.
+- **Pronunciation:** "Ray-tech" (not shown on the site).
+- **Core promise:** we are not in sales. We fix, set up and teach; we never sell or upsell.
+- **Also offered:** TV wall mounting.
+
 ## Status
 
 The old React + Vite site still runs from `main` on Render. This `rebuild` branch replaces it.

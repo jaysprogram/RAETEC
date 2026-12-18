@@ -9,7 +9,13 @@ Durable facts and decisions, one line each. Link notes for detail.
 ## Business
 - 2026-12-17: RAETEC is now an in-home tech help service for older and less tech-confident people. The old site is gone; only the logo carries over.
 - The site has two audiences: older adults, and the adult children who often book for them.
-- Serves the Orlando, FL area. Run by two founders. No clients yet, so no testimonials or client photos exist.
+- Serves the Orlando, FL area. Run by two founders, Jay Collazo and Eli Colon. No clients yet, so no testimonials or client photos exist.
+- RAETEC is pronounced "Ray-tech" (for reference only; don't show it on the site). Both founders speak Spanish: plan for an English and Spanish site.
+- Service area: Orlando, FL, covering Orange, Seminole and Lake counties.
+- No founder photos yet. Never generate images of Jay or Eli; use scenes until real photos exist.
+- Core promise to feature prominently: **we are not in sales.** We fix, set up and teach; we never sell or upsell.
+- Hours: to be decided. Use a clearly marked placeholder.
+- TV wall mounting is a confirmed service (added 2026-12-17).
 
 ## Stack
 - Bun + Tailwind CSS. Framework not chosen yet.
@@ -21,7 +27,8 @@ Durable facts and decisions, one line each. Link notes for detail.
 - No favicon yet; make one from the "R" mark.
 
 ## Images and video
-- The founder wants AI-generated stock photos, and maybe video. See the design brief's "Photos and video" section.
+- Order: licensed stock first (via the skill), else `scripts/generate-image.sh` (GPT Image through Codex, ~1 min each). Details in the design brief's "Photos and video" section.
+- Every image is logged in [notes/images.md](notes/images.md). `doorbell-porch` is on hold until doorbell installs are confirmed as a service.
 
 ## Gotchas
 - `render.yaml` still uses the old npm build. Update it for Bun before merging to `main`.
