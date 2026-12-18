@@ -26,11 +26,11 @@ log="$root/agents/website/notes/images.md"
 [ -e "$root/$out" ] && { echo "$out already exists; pick another name or delete it first" >&2; exit 1; }
 command -v codex >/dev/null || { echo "codex CLI not found" >&2; exit 1; }
 
-style="Photorealistic and documentary, like a real photo rather than glossy stock. Soft natural daylight, warm and calm colors, set in a Central Florida home. No visible brand logos, no text, no readable screen content. Any person shown is an anonymous model, never a specific real person."
+style="Photorealistic and documentary, like a real photo rather than glossy stock. Soft natural daylight, warm and calm colors, set in a Central Florida home. No brand logos, no words and no readable screen content; device buttons may show simple generic symbols (arrows, numbers, a power icon) so they look real. Any person shown is an anonymous model, never a specific real person."
 
 mkdir -p "$root/public/images"
-reply=$(mktemp)
-trap 'rm -f "$reply"' EXIT
+reply=$(mktemp); errlog=$(mktemp)
+trap 'rm -f "$reply" "$errlog"' EXIT
 
 codex exec --ephemeral -s workspace-write -C "$root" -o "$reply" \
   "Use your image generation tool to create ONE image and save it to $out. Do not create or change any other file.
@@ -39,7 +39,7 @@ Scene: $scene
 Style: $style
 Format: $format
 
-Reply with only the file path." </dev/null >/dev/null
+Reply with only the file path." </dev/null >/dev/null 2>"$errlog" || { echo "codex failed:" >&2; tail -20 "$errlog" >&2; exit 1; }
 
 [ -f "$root/$out" ] || { echo "Codex did not create $out. Its reply:" >&2; cat "$reply" >&2; exit 1; }
 

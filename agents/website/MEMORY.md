@@ -14,7 +14,8 @@ Durable facts and decisions, one line each. Link notes for detail.
 - Service area: Orlando, FL, covering Orange, Seminole and Lake counties.
 - No founder photos yet. Never generate images of Jay or Eli; use scenes until real photos exist.
 - Core promise to feature prominently: **we are not in sales.** We fix, set up and teach; we never sell or upsell.
-- Hours: to be decided. Use a clearly marked placeholder.
+- Phone, hours, email: to be decided; keep the placeholders. Open launch items are tracked in `TODO.md` at the project root.
+- Payments: Zelle, Cash App, checks, cash. No card payments, so no checkout on the site.
 - TV wall mounting is a confirmed service (added 2026-12-17).
 
 ## Stack
@@ -28,7 +29,9 @@ Durable facts and decisions, one line each. Link notes for detail.
 
 ## Images and video
 - Order: licensed stock first (via the skill), else `scripts/generate-image.sh` (GPT Image through Codex, ~1 min each). Details in the design brief's "Photos and video" section.
-- Every image is logged in [notes/images.md](notes/images.md). `doorbell-porch` is on hold until doorbell installs are confirmed as a service.
+- Every image is logged in [notes/images.md](notes/images.md) with its Codex review score. `doorbell-porch` is on hold until doorbell installs are confirmed as a service.
+- 2026-12-17: 8 usable images in `public/images/` (plus the doorbell on hold). `hands-tv-remote` was dropped after failing review 3 times, so ignore its alt text in the site copy; use `tv-mounted-wall` for the TV service.
+- Site copy (English + Spanish) is in `agents/business/notes/2026-12-17-site-copy.md`.
 
 ## Gotchas
 - `render.yaml` still uses the old npm build. Update it for Bun before merging to `main`.

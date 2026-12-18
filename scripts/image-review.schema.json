@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["verdict", "realism", "issues", "summary"],
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "enum": ["pass", "regenerate"],
+      "description": "pass: usable as a real-looking photo on the site. regenerate: has a flaw a visitor could notice."
+    },
+    "realism": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10,
+      "description": "How convincingly it reads as a real photograph (10 = indistinguishable)."
+    },
+    "issues": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Each concrete flaw and where it is in the image. Empty if none."
+    },
+    "summary": {
+      "type": "string",
+      "description": "One sentence on the overall result."
+    }
+  }
+}

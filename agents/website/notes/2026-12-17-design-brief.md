@@ -52,7 +52,8 @@ The founder wants to generate stock photos, and maybe video, for the site.
 - **How to get an image, in order:**
   1. **Licensed stock first:** `design-taste-frontend` can fetch photos from Wikimedia Commons and Unsplash (via picsum) with license details. Record the source and license in `notes/images.md`.
   2. **Generate if no stock photo fits:** run `scripts/generate-image.sh <name> "<scene>" [format]`. It uses ChatGPT's image model through the Codex CLI (about one minute per image, no API key needed), adds the house style to the prompt, saves to `public/images/<name>.png` and logs the prompt in `notes/images.md` automatically. Describe the scene only; the script adds the lighting, setting and no-logo rules.
-  3. **Look at every image** before using it, and regenerate under a new name if anything looks off.
+  3. **Review every generated image** with `scripts/review-image.sh public/images/<name>.png`. It asks Codex, in a separate read-only session, for a pass or regenerate verdict. Only "pass" images go on the site. To fix one, regenerate under a `-v2` name with the specific fix written into the scene, then rename the winner.
+  4. **Prompt tips from the first round:** avoid close-ups of hands on small devices; name details that make devices look real (camera module on a phone's back, symbols on buttons); keep people out of background picture frames.
 - **Only show services the business offers.** Check `agents/business/MEMORY.md` before picking a scene.
 - **Optimize before launch:** generated PNGs are about 2 MB each. Convert them to WebP or AVIF at the sizes the layout uses.
 - **Video:** only if it starts when the visitor presses play, has captions, and has a still image before it plays. No background or autoplay video. The best video is a short, real introduction by the two founders, which needs filming rather than generating.

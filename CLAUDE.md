@@ -12,6 +12,8 @@ RAETEC is an in-home tech help service for older and less tech-confident people:
 
 ## Status
 
+Open launch items, for the founders and the agents, are in `TODO.md`.
+
 The old React + Vite site still runs from `main` on Render. This `rebuild` branch replaces it.
 
 - Target stack: **Bun** + **Tailwind CSS**. The framework hasn't been chosen yet.
