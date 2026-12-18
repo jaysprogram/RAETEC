@@ -6,9 +6,6 @@ services:
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
     autoDeployTrigger: commit
-    domains:
-      - raetec.net
-      - www.raetec.net
     headers:
       - path: /assets/*
         name: Cache-Control
